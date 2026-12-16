@@ -5,6 +5,7 @@ Development notes, research, and planning entries.
 ## Log
 
 - [2026-12-16] reviewed n8n v1.x migration notes — flagged deprecated expression syntax
+- [2026-12-16] reviewed n8n v1.x migration notes — flagged deprecated expression syntax
 - [2026-12-14] researched n8n variables vs expressions for dynamic runtime config
 - [2026-12-14] planned input validation layer for the construction data intake flow
 - [2026-11-26] planned adding a dashboard view for workflow run statistics
