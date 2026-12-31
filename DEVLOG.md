@@ -4,6 +4,7 @@ Development notes, research, and planning entries.
 
 ## Log
 
+- [2026-12-31] researched community nodes for GeoJSON and spatial data transformation
 - [2026-12-16] reviewed n8n v1.x migration notes — flagged deprecated expression syntax
 - [2026-12-16] reviewed n8n v1.x migration notes — flagged deprecated expression syntax
 - [2026-12-14] researched n8n variables vs expressions for dynamic runtime config
